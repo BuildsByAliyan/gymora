@@ -1,0 +1,32 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+# Editors
+.vscode/
+.idea/
+*.swp
+# Logs, temp, backups
+*.log
+*.tmp
+*.bak
+*.sql
+*.dump
+*.sqlite
+*.db
+# Environment and secrets (never commit these)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+serviceAccount*.json
+firebase-adminsdk*.json
+google-services.json
+supabase/
+.supabase/
+# Node
+node_modules/
